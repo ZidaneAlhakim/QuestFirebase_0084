@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "493194177580",
+    "project_id": "fir-kotlin-4ab57",
+    "storage_bucket": "fir-kotlin-4ab57.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:493194177580:android:3b84aa9311648b29eff589",
+        "android_client_info": {
+          "package_name": "com.example.firebasepert14"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCG5Ek5yhSR0R-QsB56XPmNt6DyqPINwn8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:493194177580:android:4b72651018e945a7eff589",
+        "android_client_info": {
+          "package_name": "com.example.pertemuan14"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCG5Ek5yhSR0R-QsB56XPmNt6DyqPINwn8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
