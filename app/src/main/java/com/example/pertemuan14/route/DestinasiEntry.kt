@@ -1,0 +1,8 @@
+package com.example.pertemuan14.route
+
+import com.example.pertemuan14.R
+
+object DestinasiEntry : DestinasiNavigasi {
+    override val route = "item_entry"
+    override val titleRes = R.string.entry_siswa
+}
